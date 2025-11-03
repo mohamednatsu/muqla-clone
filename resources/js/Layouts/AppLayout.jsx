@@ -29,20 +29,7 @@ export default function AppLayout({ children }) {
                                     الرئيسية
                                     {url === '/' && <div className="absolute bottom-0 right-0 w-full h-0.5 bg-gradient-to-l from-gray-900 to-gray-600"></div>}
                                 </Link>
-                                <Link
-                                    href="/services"
-                                    className={`nav-link relative ${url === '/services' ? 'text-gray-900 font-semibold' : 'text-gray-600 hover:text-gray-900'} transition-colors duration-200`}
-                                >
-                                    خدماتنا
-                                    {url === '/services' && <div className="absolute bottom-0 right-0 w-full h-0.5 bg-gradient-to-l from-gray-900 to-gray-600"></div>}
-                                </Link>
-                                <Link
-                                    href="/properties"
-                                    className={`nav-link relative ${url === '/properties' ? 'text-gray-900 font-semibold' : 'text-gray-600 hover:text-gray-900'} transition-colors duration-200`}
-                                >
-                                    العقارات
-                                    {url === '/properties' && <div className="absolute bottom-0 right-0 w-full h-0.5 bg-gradient-to-l from-gray-900 to-gray-600"></div>}
-                                </Link>
+
                             </div>
                         </div>
 

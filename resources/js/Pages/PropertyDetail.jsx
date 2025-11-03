@@ -414,31 +414,7 @@ export default function PropertyDetail() {
                                 </div>
                             </motion.div>
 
-                            {/* Share Property */}
-                            <motion.div
-                                className="bg-linear-to-br from-blue-500 to-blue-600 text-white p-6 rounded-2xl shadow-2xl"
-                                initial={{ opacity: 0, x: 20 }}
-                                animate={{ opacity: 1, x: 0 }}
-                                transition={{ duration: 0.6, delay: 1.4 }}
-                            >
-                                <h3 className="text-xl font-bold mb-4 text-white">شارك العقار</h3>
-                                <div className="flex space-x-3 space-x-reverse">
-                                    <motion.button
-                                        className="flex-1 bg-white text-blue-600 py-3 rounded-xl font-semibold hover:bg-gray-50 transform hover:-translate-y-1 transition-all duration-300 text-sm"
-                                        whileHover={{ scale: 1.05 }}
-                                        whileTap={{ scale: 0.95 }}
-                                    >
-                                        📱 واتساب
-                                    </motion.button>
-                                    <motion.button
-                                        className="flex-1 bg-white text-blue-600 py-3 rounded-xl font-semibold hover:bg-gray-50 transform hover:-translate-y-1 transition-all duration-300 text-sm"
-                                        whileHover={{ scale: 1.05 }}
-                                        whileTap={{ scale: 0.95 }}
-                                    >
-                                        📧 بريد
-                                    </motion.button>
-                                </div>
-                            </motion.div>
+
                         </div>
                     </div>
                 </motion.div>

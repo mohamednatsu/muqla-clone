@@ -16,6 +16,10 @@ Route::get('/properties', function () {
     ]);
 });
 
+Route::get('/services', function () {
+    return Inertia::render('Services');
+});
+
 Route::get("/properties/{id}", function ($id) {
     return Inertia::render('PropertyDetail', [
         'property' => Property::findOrFail($id)
