@@ -6,7 +6,7 @@
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "cloudinary-labs/cloudinary-laravel": "*",
         "filament/filament": "^4.2",
         "inertiajs/inertia-laravel": "^2.0",
@@ -37,7 +37,7 @@
     },
     "scripts": {
         "setup": [
-            "composer install",
+            "composer install --ignore-platform-req=ext-intl --ignore-platform-req=ext-zip --no-dev --optimize-autoloader",
             "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
             "@php artisan key:generate",
             "@php artisan migrate --force",
